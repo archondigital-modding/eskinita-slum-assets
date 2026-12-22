@@ -1,0 +1,5 @@
+__pycache__/
+# Built with RealVision textures: for your own game only.
+AssetKit/atlas_local/
+AssetKit/atlas/
+AssetKit/my_qr.png

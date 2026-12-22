@@ -1,0 +1,7 @@
+{
+  "sharedAssets": {
+    "*{Model}/_BaseColorMap": "../ESKAtlas/ESKAtlas_BaseColor.png",
+    "*{Model}/_NormalMap": "../ESKAtlas/ESKAtlas_Normal.png",
+    "*{Model}/_MaskMap": "../ESKAtlas/ESKAtlas_MaskMap.png"
+  }
+}
