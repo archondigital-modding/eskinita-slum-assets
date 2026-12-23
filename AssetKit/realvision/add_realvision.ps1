@@ -34,7 +34,7 @@ try {
     if (-not (Test-Path -LiteralPath (Join-Path $from "ESKAtlas\ESKAtlas_BaseColor.png"))) { throw "The Assets folder is missing next to Add RealVision.bat." }
     New-Item -ItemType Directory -Force -Path $to | Out-Null
     Write-Host "Copying the houses..."
-    Copy-Item -Path (Join-Path $from "*") -Destination $to -Recurse -Force
+    Get-ChildItem -LiteralPath $from -Force | Copy-Item -Destination $to -Recurse -Force
 
     Write-Host "Adding stains, rust and graffiti..."
     Add-Type -AssemblyName System.Drawing

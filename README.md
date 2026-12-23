@@ -56,6 +56,11 @@ python AssetKit/build_atlas.py && python AssetKit/build_kit.py Assets
 | `--plain` | made-up signs, no real brands |
 | `--realvision FOLDER` | extra wear like `Add RealVision.bat`, into `AssetKit/atlas_local/`; can be combined with `--plain` |
 
+## AI disclosure
+
+The scripts that build the houses in `Assets/`, and the texts here, were written with AI, using the agentic AI workflow that I also use for my clients as a professional developer. Some of the pictures
+used for the textures were made with an image generator. The older houses in `Originals/` were made with Meshy, an AI 3D generator, and Blender. The scripts have been through a security review, also done with AI tools: see [SECURITY.md](SECURITY.md).
+
 ## Licensing
 
 | Part | Terms | You may share or reuse it? |
@@ -65,9 +70,9 @@ python AssetKit/build_atlas.py && python AssetKit/build_kit.py Assets
 | **Advertisements** (GCash, Maya, and the Globe, Smart, TNT, TM, Sun and DITO logos) | Belong to their owners. **No licence is given** | Not from us: ask the owners, or build with `--plain` |
 | RealVision Decals (optional, not included) | CC0 according to its author, who also lists Google street and aerial imagery among the sources | Get it from its own page. Because of those sources, we do not pass on anything made from it |
 
-**About the ads.** Sari-sari stores in the Philippines are covered in these boards, so they are here as street scenery. The names, logos, pictures
-and the people in them belong to their owners and are used without their permission. This project is free, is not made for or paid by any of these
-companies, and none of them endorses it. The ads are in `AssetKit/ads/`, on part of the shared texture in `Assets/ESKAtlas/`, and on
+**About the ads.** Sari-sari stores in the Philippines are covered in these boards, so they are here as street scenery. They are
+promotional artwork that the brands give to stores for display. The names, logos and pictures still belong to their owners. This project is free, is not
+made for or paid by any of these companies, and none of them has endorsed it. The ads are in `AssetKit/ads/`, on part of the shared texture in `Assets/ESKAtlas/`, and on
 `Originals/PHtinda3flr03`. If you own one and want it removed, open an issue and it will be taken out.
 
 **Reusing the houses in your own mod?** The CC BY licence does not cover the ads. Use `--plain` if you want to be sure that everything you ship is

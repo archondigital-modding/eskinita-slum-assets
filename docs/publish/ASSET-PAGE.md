@@ -28,7 +28,11 @@ A small Windows tool in the GitHub repository adds stains, rust and graffiti fro
 
 **About the signs**
 
-Sari-sari stores in the Philippines are covered in payment and mobile-load signs, so some houses show real ones. Those names, logos and pictures belong to their owners and are shown as street scenery only, without their permission or endorsement. An owner who wants them removed can open an issue on GitHub. The QR code on the stores is a mock and opens nothing.
+Sari-sari stores in the Philippines are covered in payment and mobile-load signs, so some houses show real ones: promotional artwork that the brands give to stores for display. It still belongs to those brands, and none of them has endorsed this project. An owner who wants them removed can open an issue on GitHub. The QR code on the stores is a mock and opens nothing.
+
+**AI disclosure**
+
+The houses are built by scripts written with AI, using the agentic AI workflow that I also use for my clients as a professional developer. Some of the pictures used for the textures were made with an image generator.
 
 **Credits**
 

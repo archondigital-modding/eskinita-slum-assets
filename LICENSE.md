@@ -4,7 +4,8 @@ The models, textures and pictures (`Assets/`, `Originals/`, `AssetKit/source/`, 
 licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 **Not covered: the advertisements.** The GCash, Maya, Globe, Smart, TNT, TM, Sun and DITO names, logos, advertisements and the people in them
-belong to their owners. They are shown as street scenery only, without permission, sponsorship or endorsement, and this licence gives nobody any
+belong to their owners. They are promotional artwork that the brands give to stores for display, shown here as street
+scenery only. None of the brands sponsors or has endorsed this project, and this licence gives nobody any
 rights to them. They are in `AssetKit/ads/`, on part of `Assets/ESKAtlas/`, and on `Originals/PHtinda3flr03`. An owner who wants them
 removed can open an issue; `build_atlas.py --plain` makes the same houses with made-up signs.
 
