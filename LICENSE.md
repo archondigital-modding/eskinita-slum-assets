@@ -10,4 +10,4 @@ removed can open an issue; `build_atlas.py --plain` makes the same houses with m
 
 For everything else: use, change and share it, also in other mods. Credit "Eskinita Slum Assets by archondigital" with a link to this repository.
 
-The scripts (`AssetKit/*.py`) are GPL-3.0, see `AssetKit/LICENSE`.
+The scripts (`AssetKit/*.py`, `AssetKit/realvision/`, `Add RealVision.bat`) are GPL-3.0, see `AssetKit/LICENSE`.

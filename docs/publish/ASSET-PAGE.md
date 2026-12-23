@@ -1,0 +1,35 @@
+# Text for the asset page
+
+**Name:** Eskinita Slum Assets
+
+**Short description:** 85 low-poly shanty houses, shacks and clusters, modelled on informal settlements in the Philippines. Made for the Eskinita mod.
+
+**Tags:** Asset, Asset Pack
+
+## Long description
+
+Shanty houses of plywood, hollow blocks and rusty iron sheet, modelled on informal settlements in the Philippines. The Eskinita mod arranges them into whole settlements.
+
+**What's in it**
+
+- Single houses of one to four floors, some with roof decks, balconies, outside stairs or unfinished tops
+- Sari-sari stores
+- Rows and clusters of up to 36 homes
+- Homes on stilts for the shore, and a platform on posts for the others
+- Small shacks for the gaps
+
+**Light on your computer**
+
+A single house has 94 to 546 triangles close up, the largest cluster about 6,600. Each has three levels of detail, and all share one texture.
+
+**Optional**
+
+A small Windows tool in the GitHub repository adds stains, rust and graffiti from your own copy of RealVision Decals.
+
+**About the signs**
+
+Sari-sari stores in the Philippines are covered in payment and mobile-load signs, so some houses show real ones. Those names, logos and pictures belong to their owners and are shown as street scenery only, without their permission or endorsement. An owner who wants them removed can open an issue on GitHub. The QR code on the stores is a mock and opens nothing.
+
+**Credits**
+
+Made by archondigital. Models and textures are CC BY 4.0, except the advertisements. A free fan project, not made or endorsed by Colossal Order, Paradox Interactive or any brand shown.

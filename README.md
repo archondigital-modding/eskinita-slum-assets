@@ -75,3 +75,5 @@ licensed to you.
 
 **Other signs** (store names, "Bawal umihi dito") are made up. Some of the pictures in `AssetKit/source/` were made with an image generator. The QR code on the
 stores is a mock: it opens nothing.
+
+If you like the houses: [buymeacoffee.com/archondigital](https://buymeacoffee.com/archondigital).

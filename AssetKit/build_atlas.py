@@ -8,8 +8,8 @@ LICENSE.md. For made-up signs without any brand run:  python build_atlas.py --pl
 RealVision (optional): with --realvision FOLDER, where FOLDER is a download of github.com/MiguelRita/RealVision-Decals, four of its
 textures weather the walls, roofs and slabs. The pack is not in this repository: it names Google imagery among its sources.
 
-QR board on the stores: QR_LINK below. --mock-qr makes one that only says it is a mock. my_qr.png next to this script wins over
-both; do not use a QR Ph code there: it holds your account or mobile number in plain text, for everyone who gets the mod.
+QR board on the stores: a mock that opens nothing, it only says that it is one. A my_qr.png next to this script is used instead, for
+your own game; do not use a QR Ph code there: it holds your account or mobile number in plain text, for everyone who gets the mod.
 --realvision writes atlas_local/ instead. That folder is for your own game only: it is in .gitignore on purpose.
 Mask map channels as CS2 reads them: R metallic, G coat, B unused, A smoothness.
 """
@@ -72,7 +72,7 @@ def ad(name, size, lines, bg, fg):
     return np.clip(np.asarray(im.resize(size, Image.LANCZOS), np.float32) * (.78 + .32 * fractal(size[0], size[1], 40))[..., None], 0, 255)
 
 
-QR_LINK = "Salamat! Mock QR only. No payment here."
+QR_TEXT = "Salamat! Mock QR only. No payment here."
 
 
 def qr(size=208):
@@ -81,7 +81,7 @@ def qr(size=208):
     if os.path.exists(own): im.paste(Image.open(own).convert("RGB").resize((size - 8, size - 8), Image.LANCZOS), (4, 4))
     else:
         import qrcode
-        q = qrcode.QRCode(border=0, box_size=1, error_correction=qrcode.constants.ERROR_CORRECT_H); q.add_data("Salamat! Mock QR only. No payment here." if "--mock-qr" in sys.argv else QR_LINK); q.make(fit=True)
+        q = qrcode.QRCode(border=0, box_size=1, error_correction=qrcode.constants.ERROR_CORRECT_H); q.add_data(QR_TEXT); q.make(fit=True)
         c = q.make_image().convert("L"); k = (size - 24) // c.width
         im.paste(c.resize((c.width * k,) * 2, Image.NEAREST), ((size - c.width * k) // 2,) * 2)
     return np.asarray(im, np.float32)
