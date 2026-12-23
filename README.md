@@ -2,6 +2,8 @@
 
 **Version 0.6.1-beta**, for the Eskinita mod of the same version
 
+**[Subscribe on Paradox Mods](https://mods.paradoxplaza.com/mods/173600/Any)**, together with [Eskinita](https://mods.paradoxplaza.com/mods/173601/Any).
+
 Light, matte shanty houses for Cities: Skylines II, modelled on informal settlements in the Philippines. Made for the
 [Eskinita](https://github.com/archondigital-modding/eskinita) mod, which arranges them into whole settlements.
 
