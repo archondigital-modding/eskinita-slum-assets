@@ -1,4 +1,6 @@
-# Eskinita Slum Assets
+# Eskinita Slum Assets (beta)
+
+**Version 0.6.1-beta**, for the Eskinita mod of the same version
 
 Light, matte shanty houses for Cities: Skylines II, modelled on informal settlements in the Philippines. Made for the
 [Eskinita](https://github.com/archondigital-modding/eskinita) mod, which arranges them into whole settlements.

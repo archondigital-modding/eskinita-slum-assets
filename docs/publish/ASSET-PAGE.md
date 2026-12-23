@@ -2,6 +2,8 @@
 
 **Name:** Eskinita Slum Assets
 
+**Version:** 0.6.1-beta (the game itself counts uploads as 1, 2, 3)
+
 **Short description:** 85 low-poly shanty houses, shacks and clusters, modelled on informal settlements in the Philippines. Made for the Eskinita mod.
 
 **Tags:** Asset, Asset Pack
