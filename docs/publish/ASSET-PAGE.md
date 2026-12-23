@@ -2,15 +2,19 @@
 
 **Name:** Eskinita Slum Assets
 
-**Version:** 0.6.1-beta (the game itself counts uploads as 1, 2, 3)
+**Version:** 0.6.1-beta
+
+**Paradox Mods number:** 173600
 
 **Short description:** 85 low-poly shanty houses, shacks and clusters, modelled on informal settlements in the Philippines. Made for the Eskinita mod.
 
-**Tags:** Asset, Asset Pack
+**Tags:** Prefab
 
 ## Long description
 
 Shanty houses of plywood, hollow blocks and rusty iron sheet, modelled on informal settlements in the Philippines. The Eskinita mod arranges them into whole settlements.
+
+They need that mod: on their own, they do not show up in the building menus.
 
 **What's in it**
 
@@ -26,7 +30,7 @@ A single house has 94 to 546 triangles close up, the largest cluster about 6,600
 
 **Optional**
 
-A small Windows tool in the GitHub repository adds stains, rust and graffiti from your own copy of RealVision Decals.
+A small Windows tool in the GitHub repository adds stains, rust and graffiti from your own copy of RealVision Decals. The screenshots show the houses with it. Without it they look cleaner.
 
 **About the signs**
 
