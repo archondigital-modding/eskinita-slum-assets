@@ -250,6 +250,11 @@ def main():
     Image.fromarray(np.clip(nor * 127.5 + 127.5, 0, 255).astype(np.uint8)).save(f"{out}/ESKAtlas_Normal.png", optimize=True)
     Image.fromarray(np.clip(mask * 255, 0, 255).astype(np.uint8), "RGBA").save(f"{out}/ESKAtlas_MaskMap.png", optimize=True)
     json.dump(rects, open(f"{out}/atlas.json", "w"), indent=1)
+    if not REALVISION:   # for "Add RealVision.bat": where the parts that get extra wear sit, in pixels without their padding
+        wear = {n: "stain" for n in ("ply1", "ply2", "concrete", "block", "planks")}; wear.update({n: "rust" for n in rects if n.startswith("iron_")}); wear["graffiti"] = "graffiti"
+        os.makedirs(f"{HERE}/realvision", exist_ok=True)
+        with open(f"{HERE}/realvision/regions.txt", "w", newline="\n") as f:
+            for n, kind in wear.items(): r = rects[n]; f.write(f"{kind} {round(r['u0'] * SIZE)} {round((1 - r['v1']) * SIZE)} {round((r['u1'] - r['u0']) * SIZE)} {round((r['v1'] - r['v0']) * SIZE)}\n")
     print(f"{len(rects)} parts, used {used} of {SIZE} px")
 
 

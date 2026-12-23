@@ -32,17 +32,16 @@ Nothing else is required.
 ## Optional: more wear with RealVision
 
 [RealVision Decals](https://github.com/MiguelRita/RealVision-Decals) by Miguel Rita can add extra rust, mud and graffiti to the walls and roofs.
-**The houses are complete without it.** It is not included here; to use it, before you import the houses:
+**The houses are complete without it.** The pack is not included here; the tool below uses your own copy. Windows only, nothing else to install:
 
-1. Download RealVision Decals from its own page and unpack it.
-2. Run, with the path of that folder:
-   ```
-   pip install numpy pillow qrcode
-   python AssetKit/build_atlas.py --realvision "C:/path/to/RealVision-Decals-main"
-   ```
-3. Copy the three `ESKAtlas_*.png` files from `AssetKit/atlas_local/` over the ones in `Assets/ESKAtlas/`, then import. The houses themselves do not change.
+1. Subscribe to **RealVision Decals** on Paradox Mods and start the game once, so that it is downloaded.
+2. Double-click **`Add RealVision.bat`**. If it does not find the pack, drag the pack's folder onto it.
+3. In the game's asset editor, choose the new folder `With RealVision` as the project folder and import its `Assets`, instead of the `Assets` here.
 
-Keep the result for your own game. Please do not publish it: see the licensing table.
+Your `Assets` folder is not changed, so you can go back by importing it again: the houses are replaced, not doubled, as long as the folder you import is called `Assets`
+and lies directly in the project folder.
+
+Keep `With RealVision` for your own game. Please do not publish it: see the licensing table.
 
 ## Build the houses yourself
 
@@ -55,14 +54,14 @@ python AssetKit/build_atlas.py && python AssetKit/build_kit.py Assets
 |---|---|
 | none | as published, with the ad boards |
 | `--plain` | made-up signs, no real brands |
-| `--realvision FOLDER` | extra wear, can be combined with `--plain` |
+| `--realvision FOLDER` | extra wear like `Add RealVision.bat`, into `AssetKit/atlas_local/`; can be combined with `--plain` |
 
 ## Licensing
 
 | Part | Terms | You may share or reuse it? |
 |---|---|---|
 | Models, textures, pictures by archondigital | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Yes, with credit: "Eskinita Slum Assets by archondigital" and a link here |
-| Scripts, `AssetKit/*.py` | GPL-3.0 | Yes, under the same licence |
+| Scripts: `AssetKit/*.py`, `AssetKit/realvision/`, `Add RealVision.bat` | GPL-3.0 | Yes, under the same licence |
 | **Advertisements** (GCash, Maya, and the Globe, Smart, TNT, TM, Sun and DITO logos) | Belong to their owners. **No licence is given** | Not from us: ask the owners, or build with `--plain` |
 | RealVision Decals (optional, not included) | CC0 according to its author, who also lists Google street and aerial imagery among the sources | Get it from its own page. Because of those sources, we do not pass on anything made from it |
 
