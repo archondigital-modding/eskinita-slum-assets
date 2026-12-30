@@ -75,7 +75,7 @@ python AssetKit/build_atlas.py && python AssetKit/build_kit.py MyAssets
 ## AI disclosure
 
 The scripts that build the houses in `Assets/`, and the texts here, were written with AI, using the agentic AI workflow that I also use for my clients as a professional developer. Some of the pictures
-used for the textures were made with an image generator. The older houses in `Originals/` were made with Meshy, an AI 3D generator, and Blender. The scripts have been through a security review, also done with AI tools: see [SECURITY.md](SECURITY.md).
+used for the textures were made with an image generator. The newer textures and the two corner houses were made with Meshy. The older houses in `Originals/` were made with Meshy, an AI 3D generator, and Blender. The scripts have been through a security review, also done with AI tools: see [SECURITY.md](SECURITY.md).
 
 ## Licensing
 

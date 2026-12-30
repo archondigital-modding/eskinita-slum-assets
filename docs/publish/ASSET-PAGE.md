@@ -43,7 +43,7 @@ Sari-sari stores in the Philippines are covered in payment and mobile-load signs
 
 **AI disclosure**
 
-The houses are built by scripts written with AI, using the agentic AI workflow that I also use for my clients as a professional developer. Some of the pictures used for the textures were made with an image generator.
+The houses are built by scripts written with AI, using the agentic AI workflow that I also use for my clients as a professional developer. Some of the pictures used for the textures were made with an image generator. The newer textures and the two corner houses were made with Meshy.
 
 **Credits**
 
