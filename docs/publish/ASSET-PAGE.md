@@ -2,7 +2,7 @@
 
 **Name:** Eskinita Slum Assets
 
-**Version:** 0.7.0-beta
+**Version:** 0.7.1-beta
 
 **Paradox Mods number:** 173600
 
@@ -12,7 +12,7 @@
 
 ## Changelog for this version
 
-New: two houses with a triangular plan, for the corners between lanes. All houses have new textures, with patched roofs, hollow-block walls and shop counters, and the big clusters now have narrow gaps between the houses. Four boards with photos of people are replaced by painted signs. The other houses keep their size and place, so settlements in saved cities stay where they are.
+New: lit windows at night, in a warm yellow. How many are lit depends on how many people are home. By day the houses look the same as before. Everything else is unchanged, so settlements in saved cities stay as they are, and the Eskinita mod does not need an update.
 
 ## Long description
 
@@ -28,10 +28,11 @@ They need that mod: on their own, they do not show up in the building menus.
 - Two houses with a triangular plan, for the corners between lanes
 - Homes on stilts for the shore, and a platform on posts for the others
 - Small shacks for the gaps
+- Windows that light up at night
 
 **Light on your computer**
 
-A single house has 94 to 534 triangles close up, the largest cluster about 6,500. Each has three levels of detail, and all share one texture.
+A single house has 96 to 542 triangles close up, the largest cluster about 6,600. Each has three levels of detail, and all share one texture.
 
 **Optional**
 

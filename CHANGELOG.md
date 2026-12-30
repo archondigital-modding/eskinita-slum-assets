@@ -2,6 +2,20 @@
 
 The mod has its own: [Eskinita](https://github.com/archondigital-modding/eskinita/blob/main/CHANGELOG.md).
 
+## 0.7.1-beta (31 December 2026)
+
+### New
+
+- Lit windows at night, in a warm yellow: 354 window openings on 87 models. The panes were made with Meshy. How many are lit depends on how many people are home.
+
+### Changed
+
+- 2 to 130 more triangles per model, close up and at medium distance. The most distant version has no lit windows.
+
+### Saved cities
+
+- Nothing else is different, so settlements stay as they are. The Eskinita mod does not need an update.
+
 ## 0.7.0-beta (30 December 2026)
 
 ### New

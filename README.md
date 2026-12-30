@@ -1,6 +1,6 @@
 # Eskinita Slum Assets (beta)
 
-**Version 0.7.0-beta**, for the Eskinita mod of the same version ([what is new](CHANGELOG.md))
+**Version 0.7.1-beta**, for the Eskinita mod 0.7.0-beta ([what is new](CHANGELOG.md))
 
 **[Subscribe on Paradox Mods](https://mods.paradoxplaza.com/mods/173600/Any)**, together with [Eskinita](https://mods.paradoxplaza.com/mods/173601/Any).
 
@@ -11,15 +11,15 @@ Light, matte shanty houses for Cities: Skylines II, modelled on informal settlem
 
 | Folder names | What they are | Triangles, close up |
 |---|---|---|
-| `ESKKubo`, `ESKBarong`, `ESKBakuran`, `ESKPatong` | single houses, one to three floors | 124 to 534 |
-| `ESKTindahan` | sari-sari stores | 132 to 478 |
-| `ESKHilera`, `ESKLooban`, `ESKKumpol`, `ESKPurok` | rows and clusters, up to 36 homes | 208 to 6,502 |
-| `ESKTatlo` | ten three-floor houses, 5.4 x 4.4 x 8.8 m | 102 to 168 |
-| `ESKHalo` | twenty houses of one to four floors, no two alike in outline: roof decks, overhangs, balconies, outside stairs, towers, unfinished tops | 94 to 424 |
-| `ESKKanto01`, `ESKKanto02` | two-floor houses with a triangular plan (45 and 30 degrees), for the corners between lanes | 182 and 112 |
-| `ESKTubigan` | eight homes on stilts, for shallow water and steep ground | 162 to 238 |
+| `ESKKubo`, `ESKBarong`, `ESKBakuran`, `ESKPatong` | single houses, one to three floors | 126 to 542 |
+| `ESKTindahan` | sari-sari stores | 134 to 488 |
+| `ESKHilera`, `ESKLooban`, `ESKKumpol`, `ESKPurok` | rows and clusters, up to 36 homes | 212 to 6,632 |
+| `ESKTatlo` | ten three-floor houses, 5.4 x 4.4 x 8.8 m | 104 to 174 |
+| `ESKHalo` | twenty houses of one to four floors, no two alike in outline: roof decks, overhangs, balconies, outside stairs, towers, unfinished tops | 96 to 434 |
+| `ESKKanto01`, `ESKKanto02` | two-floor houses with a triangular plan (45 and 30 degrees), for the corners between lanes | 188 and 116 |
+| `ESKTubigan` | eight homes on stilts, for shallow water and steep ground | 168 to 244 |
 | `ESKEntablado01` | a platform on posts: Eskinita puts it under any other house | 100 |
-| `ESKSiksik`, `ESKKerb01` | shacks for the gaps, a piece of broken kerb | 28 to 98 |
+| `ESKSiksik`, `ESKKerb01` | shacks for the gaps, a piece of broken kerb | 30 to 100 |
 
 Every one has three levels of detail, and all share one texture (`ESKAtlas`), so a whole settlement costs the memory of one house.
 
@@ -41,6 +41,9 @@ Every model with its name and its triangles at the three levels of detail:
 
 Import the folders in `Assets/` with the game's asset editor. Keep `ESKAtlas` next to them. The mod finds them by name, so do not rename them.
 Nothing else is required.
+
+The files ending in `_Wif` are the windows that light up at night. The editor gives them a neutral light by default. The version on Paradox Mods uses `#F5C27A` at a
+brightness of 0.40, which you can set for each of these files in the import panel.
 
 ## Optional: more wear with RealVision
 
