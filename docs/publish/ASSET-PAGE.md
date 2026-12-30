@@ -35,7 +35,7 @@ A single house has 94 to 534 triangles close up, the largest cluster about 6,500
 
 **Optional**
 
-A small Windows tool in the GitHub repository adds stains, rust and graffiti from your own copy of RealVision Decals. The screenshots show the houses with it. Without it they look cleaner.
+A small Windows tool in the GitHub repository adds stains, rust and graffiti from your own copy of RealVision Decals.
 
 **About the signs**
 
