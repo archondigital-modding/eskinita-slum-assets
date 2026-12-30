@@ -31,7 +31,7 @@ Every one has three levels of detail, and all share one texture (`ESKAtlas`), so
 
 ## Model index
 
-Every model with its name and its triangles at the three levels of detail:
+Every model with its name and its triangles at the three levels of detail, not counting the window panes of 0.7.1-beta:
 [single homes and stores](docs/model-index-1.jpg), [mixed homes and corner houses](docs/model-index-2.jpg),
 [rows, lanes and clusters](docs/model-index-3.jpg), [tall homes, shacks and stilt houses](docs/model-index-4.jpg).
 
