@@ -1,30 +1,39 @@
 # Eskinita Slum Assets (beta)
 
-**Version 0.6.1-beta**, for the Eskinita mod of the same version
+**Version 0.7.0-beta**, for the Eskinita mod of the same version ([what is new](CHANGELOG.md))
 
 **[Subscribe on Paradox Mods](https://mods.paradoxplaza.com/mods/173600/Any)**, together with [Eskinita](https://mods.paradoxplaza.com/mods/173601/Any).
 
 Light, matte shanty houses for Cities: Skylines II, modelled on informal settlements in the Philippines. Made for the
 [Eskinita](https://github.com/archondigital-modding/eskinita) mod, which arranges them into whole settlements.
 
-![Some of the houses](docs/houses.jpg)
+![All the houses](docs/houses.jpg)
 
 | Folder names | What they are | Triangles, close up |
 |---|---|---|
-| `ESKKubo`, `ESKBarong`, `ESKBakuran`, `ESKPatong` | single houses, one to three floors | 126 to 546 |
-| `ESKTindahan` | sari-sari stores | 132 to 462 |
-| `ESKHilera`, `ESKLooban`, `ESKKumpol`, `ESKPurok` | rows and clusters, up to 36 homes | 208 to 6,600 |
-| `ESKTatlo` | ten three-floor houses, 5.4 x 4.4 x 8.8 m | 108 to 178 |
-| `ESKHalo` | twenty houses of one to four floors, no two alike in outline: roof decks, overhangs, balconies, outside stairs, towers, unfinished tops | 94 to 460 |
-| `ESKTubigan` | eight homes on stilts, for shallow water and steep ground | 162 to 210 |
+| `ESKKubo`, `ESKBarong`, `ESKBakuran`, `ESKPatong` | single houses, one to three floors | 124 to 534 |
+| `ESKTindahan` | sari-sari stores | 132 to 478 |
+| `ESKHilera`, `ESKLooban`, `ESKKumpol`, `ESKPurok` | rows and clusters, up to 36 homes | 208 to 6,502 |
+| `ESKTatlo` | ten three-floor houses, 5.4 x 4.4 x 8.8 m | 102 to 168 |
+| `ESKHalo` | twenty houses of one to four floors, no two alike in outline: roof decks, overhangs, balconies, outside stairs, towers, unfinished tops | 94 to 424 |
+| `ESKKanto01`, `ESKKanto02` | two-floor houses with a triangular plan (45 and 30 degrees), for the corners between lanes | 182 and 112 |
+| `ESKTubigan` | eight homes on stilts, for shallow water and steep ground | 162 to 238 |
 | `ESKEntablado01` | a platform on posts: Eskinita puts it under any other house | 100 |
-| `ESKSiksik`, `ESKKerb01` | shacks for the gaps, a piece of broken kerb | 28 to 84 |
+| `ESKSiksik`, `ESKKerb01` | shacks for the gaps, a piece of broken kerb | 28 to 98 |
 
 Every one has three levels of detail, and all share one texture (`ESKAtlas`), so a whole settlement costs the memory of one house.
 
-![Clusters with two, three and four floors side by side](docs/mixed-heights.jpg)
+![The eight big clusters](docs/mixed-heights.jpg)
+![Sari-sari stores](docs/stores.jpg)
+![The two corner houses, front and long side](docs/corner-houses.jpg)
 ![Homes on stilts](docs/stilts.jpg)
 ![Three-floor houses](docs/three-floors.jpg)
+
+## Model index
+
+Every model with its name and its triangles at the three levels of detail:
+[single homes and stores](docs/model-index-1.jpg), [mixed homes and corner houses](docs/model-index-2.jpg),
+[rows, lanes and clusters](docs/model-index-3.jpg), [tall homes, shacks and stilt houses](docs/model-index-4.jpg).
 
 `Originals/` holds the author's earlier houses (names with `PH`). They are heavier (about 10,000 to 60,000 triangles, a texture each) and are here for completeness.
 
@@ -49,14 +58,17 @@ Keep `With RealVision` for your own game. Please do not publish it: see the lice
 
 ## Build the houses yourself
 
+These scripts make the houses as they were in version 0.6.1-beta. The new textures, the shop counters, the patched roofs and the two corner houses of 0.7.0-beta were
+added afterwards and are only in `Assets/`, so build into another folder if you want to keep them.
+
 ```
 pip install bpy numpy pillow qrcode
-python AssetKit/build_atlas.py && python AssetKit/build_kit.py Assets
+python AssetKit/build_atlas.py && python AssetKit/build_kit.py MyAssets
 ```
 
 | Option for `build_atlas.py` | Result |
 |---|---|
-| none | as published, with the ad boards |
+| none | with the ad boards |
 | `--plain` | made-up signs, no real brands |
 | `--realvision FOLDER` | extra wear like `Add RealVision.bat`, into `AssetKit/atlas_local/`; can be combined with `--plain` |
 

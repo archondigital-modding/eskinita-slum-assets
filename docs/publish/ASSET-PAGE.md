@@ -2,13 +2,17 @@
 
 **Name:** Eskinita Slum Assets
 
-**Version:** 0.6.1-beta
+**Version:** 0.7.0-beta
 
 **Paradox Mods number:** 173600
 
-**Short description:** 85 low-poly shanty houses, shacks and clusters, modelled on informal settlements in the Philippines. Made for the Eskinita mod.
+**Short description:** 87 low-poly shanty houses, shacks and clusters, modelled on informal settlements in the Philippines. Made for the Eskinita mod.
 
 **Tags:** Prefab
+
+## Changelog for this version
+
+New: two houses with a triangular plan, for the corners between lanes. All houses have new textures, with patched roofs, hollow-block walls and shop counters, and the big clusters now have narrow gaps between the houses. Four boards with photos of people are replaced by painted signs. The other houses keep their size and place, so settlements in saved cities stay where they are.
 
 ## Long description
 
@@ -21,12 +25,13 @@ They need that mod: on their own, they do not show up in the building menus.
 - Single houses of one to four floors, some with roof decks, balconies, outside stairs or unfinished tops
 - Sari-sari stores
 - Rows and clusters of up to 36 homes
+- Two houses with a triangular plan, for the corners between lanes
 - Homes on stilts for the shore, and a platform on posts for the others
 - Small shacks for the gaps
 
 **Light on your computer**
 
-A single house has 94 to 546 triangles close up, the largest cluster about 6,600. Each has three levels of detail, and all share one texture.
+A single house has 94 to 534 triangles close up, the largest cluster about 6,500. Each has three levels of detail, and all share one texture.
 
 **Optional**
 
